@@ -8,8 +8,7 @@ export default function Hero({ t }) {
         <h1>{t?.greeting || "I’m Dhymas Nanda Yusuf"}</h1>
         <h2>{t?.role || "Software Engineer"}</h2>
         <p>
-          {t?.description || 
-            "Software Engineer with 2+ years of experience across Software Houses, Healthcare, IT Consulting, and Infrastructure sectors..."}
+          {t?.description}
         </p>
         
         <div className="social-cta">

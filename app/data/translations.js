@@ -10,7 +10,7 @@ export const translations = {
     hero: {
       greeting: "I’m Dhymas Nanda Yusuf",
       role: "Software Engineer",
-      description: "Software Engineer with 2+ years of experience across Software Houses, Healthcare, IT Consulting, and Infrastructure sectors, specializing in building scalable, secure, and user-focused web applications. Proficient in backend development using PHP (Native, Laravel, CodeIgniter) alongside MySQL, PostgreSQL, and SQL Server 2008 R2, with a strong focus on system scalability, database optimization, and robust security architectures. Currently expanding expertise into the Next.js and Node.js ecosystem to deliver modern fullstack solutions and AI integrations as needed, I am passionate about transforming complex business requirements into efficient digital products that solve real world challenges and drive measurable business value.",
+      description: "Software Engineer with 2+ years of experience across the Software House, Healthcare, IT Consulting, and Infrastructure sectors. Specializes in building scalable, secure, and user focused web applications, with strong expertise in backend development and robust security architectures. Currently expanding expertise into modern fullstack development and AI integrations. Passionate about transforming complex business requirements into efficient digital products that solve real world challenges and deliver measurable business value.",
     },
     experience: {
       badge: "EXPERIENCE",
@@ -76,7 +76,7 @@ export const translations = {
     hero: {
       greeting: "Saya Dhymas Nanda Yusuf",
       role: "Software Engineer",
-      description: "Software Engineer dengan pengalaman lebih dari 2 tahun di sektor Software House, Layanan Kesehatan, Konsultan IT, dan Infrastruktur, yang berspesialisasi dalam membangun aplikasi web yang skalabel, aman, dan berfokus pada pengguna. Mahir dalam pengembangan backend menggunakan PHP (Native, Laravel, CodeIgniter) serta MySQL, PostgreSQL, dan SQL Server 2008 R2, dengan fokus kuat pada skalabilitas sistem, optimasi basis data, dan arsitektur keamanan yang andal. Saat ini sedang memperluas keahlian ke dalam ekosistem Next.js dan Node.js untuk menghadirkan solusi fullstack modern dan integrasi AI, saya memiliki passion untuk mengubah kebutuhan bisnis yang kompleks menjadi produk digital yang efisien.",
+      description: "Software Engineer dengan pengalaman lebih dari 2 tahun di berbagai sektor, meliputi Software House, Layanan Kesehatan (Healthcare), Konsultasi IT, dan Infrastruktur. Spesialis dalam membangun aplikasi web yang scalable (mudah dikembangkan), aman, dan berfokus pada pengguna, dengan keahlian mendalam di bidang pengembangan backend serta arsitektur keamanan yang tangguh. Saat ini sedang memperluas keahlian ke pengembangan fullstack modern dan integrasi AI. Memiliki antusiasme tinggi dalam menerjemahkan kebutuhan bisnis yang kompleks menjadi produk digital efisien yang mampu memecahkan tantangan nyata dan memberikan nilai bisnis yang terukur.",
     },
     experience: {
       badge: "PENGALAMAN",
