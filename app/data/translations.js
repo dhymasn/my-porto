@@ -85,12 +85,22 @@ export const translations = {
           desc: "An internal operations and intelligence platform designed to extract data with AI to summarize project updates, action items, incident root causes, post-mortem drafts, and blocker escalations.",  
         },
         {
-          href:"https://nexuusops.netlify.app/",
+          href:"https://asosiasisampah.co.id/",
+          image: "/img/web-apsi.png",
+          judul: "APSI",
+          tech: "Codeigniter · Javascript · Jquery · Bootstrap · MySQL",
+          desc: "A web based information system as well as a sales and inventory management platform designed for recycling businesses. The system streamlines stock management, sales transactions, and inventory tracking, enabling business owners to manage their operations more efficiently. By providing centralized data management and operational reporting, the platform helps improve inventory accuracy, optimize business processes, and support informed decision-making. This project demonstrates the development of a functional and user friendly solution tailored to the needs of the recycling industry.",  
+        },
+        {
+          href:"https://kopaci-b6509d.netlify.app/",
           image: "/img/kopaci.jpg",
           judul: "Kopaci",
           tech: "Next JS · PHP Native · MySQL · Jquery · Javascript · Tailwind CSS · Bootstrap",
           desc: "An internal corporate platform designed to streamline member data management, savings and loan transactions, and financial reporting for employee cooperatives.",  
         },
+
+        
+        
       ]
     }
   },
