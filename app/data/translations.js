@@ -92,7 +92,7 @@ export const translations = {
           desc: "A web based information system as well as a sales and inventory management platform designed for recycling businesses. The system streamlines stock management, sales transactions, and inventory tracking, enabling business owners to manage their operations more efficiently. By providing centralized data management and operational reporting, the platform helps improve inventory accuracy, optimize business processes, and support informed decision-making. This project demonstrates the development of a functional and user friendly solution tailored to the needs of the recycling industry.",  
         },
         {
-          href:"https://kopaci-b6509d.netlify.app/",
+          href:"https://kopaci-or-id.netlify.app/",
           image: "/img/kopaci.jpg",
           judul: "Kopaci",
           tech: "Next JS · PHP Native · MySQL · Jquery · Javascript · Tailwind CSS · Bootstrap",
@@ -169,5 +169,40 @@ export const translations = {
         }
       ]
     },
+    portfolio: {
+      badge: "SEMUA KARYA",
+      title: "Beragam Proyek, Pengalaman Luas",
+      subtitle: "Memberikan nilai di setiap tantangan, mulai dari platform e-commerce dan pendaftaran layanan kesehatan hingga alat manajemen proyek serta solusi korporat.",
+      cardportfo: [
+        {
+          href: "https://tabuku.id/",
+          image: "/img/tabuku.jpg",
+          judul: "Tabuku",
+          tech: "Codeigniter · Javascript · Jquery · Bootstrap · MySQL · Custom Design",
+          desc: "Platform e-commerce buku anak terintegrasi yang dirancang untuk menyederhanakan manajemen produk, pemrosesan pesanan, serta transaksi digital secara efisien.",
+        },
+        {
+          href: "https://nexuusops.netlify.app/",
+          image: "/img/nexusops.png",
+          judul: "NexusOps",
+          tech: "Next.js · TypeScript · Node.js · MySQL · Tailwind CSS · AI Integration",
+          desc: "Platform operasional dan intelijen internal yang dirancang untuk mengekstrak data dengan AI guna meringkas pembaruan proyek, action item, akar masalah insiden, draf post-mortem, serta eskalasi blocker.",
+        },
+        {
+          href: "https://asosiasisampah.co.id/",
+          image: "/img/web-apsi.png",
+          judul: "APSI",
+          tech: "Codeigniter · Javascript · Jquery · Bootstrap · MySQL",
+          desc: "Sistem informasi berbasis web sekaligus platform manajemen penjualan dan inventaris yang dirancang untuk bisnis daur ulang. Sistem ini menyederhanakan pengelolaan stok, transaksi penjualan, dan pelacakan inventaris, sehingga memudahkan pemilik usaha mengelola operasional dengan lebih efisien. Dengan menyediakan manajemen data terpusat dan pelaporan operasional, platform ini membantu meningkatkan akurasi inventaris, mengoptimalkan proses bisnis, serta mendukung pengambilan keputusan yang tepat. Proyek ini menunjukkan pengembangan solusi yang fungsional dan ramah pengguna sesuai kebutuhan industri daur ulang.",
+        },
+        {
+          href: "https://kopaci-or-id.netlify.app/",
+          image: "/img/kopaci.jpg",
+          judul: "Kopaci",
+          tech: "Next JS · PHP Native · MySQL · Jquery · Javascript · Tailwind CSS · Bootstrap",
+          desc: "Platform internal perusahaan yang dirancang untuk menyederhanakan pengelolaan data anggota, transaksi simpan pinjam, serta pelaporan keuangan bagi koperasi karyawan.",
+        },
+      ]
+    }
   },
 };
