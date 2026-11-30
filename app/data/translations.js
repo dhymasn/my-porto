@@ -65,6 +65,34 @@ export const translations = {
         }
       ]
     },
+    portfolio: {
+      badge: "ALL WORK",
+      title: "Diverse Projects, Varied Experience",
+      subtitle: "Delivering value through every challenge from e-commerce platforms and healthcare registration to project management tools and enterprise solutions.",
+      cardportfo: [ 
+        {
+          href:"https://tabuku.id/",
+          image: "/img/tabuku.jpg",
+          judul: "Tabuku",
+          tech: "Codeigniter · Javascript · Jquery · Bootstrap · MySQL · Custom Design",
+          desc: "An integrated children's book e-commerce platform designed to streamline product management, order processing, and digital transactions efficiently.",  
+        },
+        {
+          href:"https://nexuusops.netlify.app/",
+          image: "/img/nexusops.png",
+          judul: "NexusOps",
+          tech: "Next.js · TypeScript · Node.js · MySQL · Tailwind CSS · AI Integration",
+          desc: "An internal operations and intelligence platform designed to extract data with AI to summarize project updates, action items, incident root causes, post-mortem drafts, and blocker escalations.",  
+        },
+        {
+          href:"https://nexuusops.netlify.app/",
+          image: "/img/kopaci.jpg",
+          judul: "Kopaci",
+          tech: "Next JS · PHP Native · MySQL · Jquery · Javascript · Tailwind CSS · Bootstrap",
+          desc: "An internal corporate platform designed to streamline member data management, savings and loan transactions, and financial reporting for employee cooperatives.",  
+        },
+      ]
+    }
   },
   ID: {
     nav: {
